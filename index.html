@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="fa" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seyed M. H. Kamali — Portfolio</title>
+  <meta name="description" content="Seyed Mohammad Hossein Kamali — Senior Graphic, Motion, Video & AI Designer. Brand systems, broadcast graphics, motion & AI-assisted visuals." />
+  <meta name="author" content="Seyed Mohammad Hossein Kamali" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            dark: '#0A0A0A',
+            card: '#141414',
+            red: '#E53935',
+            redDark: '#C62828',
+            muted: '#A0A0A0',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          borderRadius: {
+            '4xl': '2rem',
+            '5xl': '2.5rem',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body { background: #0A0A0A; }
+    .red-gradient { background: linear-gradient(135deg, #E53935 0%, #C62828 100%); }
+    .project-card img { transition: transform 0.5s ease; }
+    .project-card:hover img { transform: scale(1.05); }
+  </style>
+</head>
+<body class="bg-dark text-white font-sans antialiased">
+
+  <!-- ========== TOP NAV ========== -->
+  <header class="fixed top-0 inset-x-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 pt-4">
+      <div class="red-gradient rounded-full px-6 py-3 flex items-center justify-between shadow-lg shadow-red/20">
+        <div class="flex items-center gap-6 text-sm font-medium">
+          <a href="#work" class="hover:opacity-80 transition">Work</a>
+          <a href="#services" class="hover:opacity-80 transition">Services</a>
+        </div>
+        <div class="text-xl font-black tracking-tight">SE</div>
+        <div class="flex items-center gap-6 text-sm font-medium">
+          <a href="#about" class="hover:opacity-80 transition">About</a>
+          <a href="#contact" class="hover:opacity-80 transition">Contact</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="pt-28 pb-12 px-4">
+    <div class="max-w-6xl mx-auto">
+      
+      <div class="bg-card rounded-5xl overflow-hidden relative">
+        <div class="grid lg:grid-cols-12 min-h-[520px]">
+          
+          <div class="lg:col-span-5 p-8 lg:p-12 flex flex-col justify-center relative z-10">
+            <div class="inline-flex items-center gap-2 text-red text-sm font-semibold mb-6">
+              <span class="w-2 h-2 rounded-full bg-red"></span>
+              // Graphic · Motion · AI Designer
+            </div>
+            
+            <h1 class="text-5xl lg:text-6xl xl:text-7xl font-black leading-[0.95] tracking-tight mb-6">
+              Seyed<br>
+              <span class="text-red">Kamali</span>
+            </h1>
+            
+            <p class="text-muted text-sm leading-relaxed max-w-xs mb-8">
+              Senior Graphic, Motion, Video & AI Designer with 10+ years of experience. Brand systems, broadcast graphics, motion & AI-assisted visuals.
+            </p>
+
+            <div class="flex flex-wrap gap-3">
+              <div class="bg-dark/80 border border-white/10 rounded-2xl px-4 py-3">
+                <div class="text-2xl font-bold">10+</div>
+                <div class="text-[11px] text-muted">Years Experience</div>
+              </div>
+              <div class="bg-dark/80 border border-white/10 rounded-2xl px-4 py-3">
+                <div class="text-2xl font-bold">3</div>
+                <div class="text-[11px] text-muted">Years IRIB / TV</div>
+              </div>
+              <div class="bg-dark/80 border border-white/10 rounded-2xl px-4 py-3">
+                <div class="text-2xl font-bold">3</div>
+                <div class="text-[11px] text-muted">Years Graphic Lab UK</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 relative">
+            <img src="assets/images/portrait-suit.jpg" alt="Seyed Mohammad Hossein Kamali — Senior Designer" class="absolute inset-0 w-full h-full object-cover object-top">
+            <div class="absolute inset-0 bg-gradient-to-r from-card via-transparent to-transparent"></div>
+            <div class="absolute bottom-6 right-6 bg-red text-white text-xs font-bold px-4 py-2 rounded-full">
+              Available for Remote Work
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-4 flex flex-wrap gap-2 justify-center lg:justify-start">
+        <span class="bg-card border border-white/10 text-xs px-4 py-2 rounded-full">Brand Identity</span>
+        <span class="bg-card border border-white/10 text-xs px-4 py-2 rounded-full">Motion Graphics</span>
+        <span class="bg-card border border-white/10 text-xs px-4 py-2 rounded-full">Broadcast Design</span>
+        <span class="bg-card border border-white/10 text-xs px-4 py-2 rounded-full">UI Design</span>
+        <span class="bg-card border border-white/10 text-xs px-4 py-2 rounded-full">AI Content</span>
+        <span class="bg-card border border-white/10 text-xs px-4 py-2 rounded-full">Video Editing</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="py-8 px-4">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-4">
+      
+      <div class="md:col-span-5 bg-card rounded-4xl p-8 flex flex-col justify-between">
+        <div>
+          <div class="text-red text-sm font-semibold mb-3">// About</div>
+          <h2 class="text-3xl font-bold mb-4 leading-tight">A bit about me</h2>
+          <p class="text-muted text-sm leading-relaxed mb-5">
+            Seyed Mohammad Hossein Kamali. I build visual systems that work under real production pressure — from broadcast graphics and educational TV to international brand identities and AI-assisted content.
+          </p>
+          <div class="text-xs text-muted space-y-1.5">
+            <div>• Senior Graphic Designer — <span class="text-white">Soraya TV Program</span></div>
+            <div>• Graphic Designer — <span class="text-white">Forge Content Production</span></div>
+            <div>• Senior Graphic Designer — <span class="text-white">Iran Television School</span></div>
+            <div>• Graphic Designer — <span class="text-white">Graphic Lab (UK)</span></div>
+            <div>• Broadcast Design — <span class="text-white">IRIB</span></div>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 mt-6">
+          <div class="w-12 h-12 rounded-full overflow-hidden">
+            <img src="assets/images/portrait-studio.jpg" alt="Seyed Kamali portrait" class="w-full h-full object-cover">
+          </div>
+          <div>
+            <div class="font-semibold text-sm">Seyed Kamali</div>
+            <div class="text-xs text-muted">Iran · Open to Remote</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="md:col-span-7 rounded-4xl overflow-hidden relative min-h-[320px]">
+        <img src="assets/images/portrait-studio.jpg" alt="Cinematic portrait of Seyed Kamali" class="absolute inset-0 w-full h-full object-cover object-center">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+        <div class="absolute bottom-6 left-6 right-6">
+          <div class="text-white text-lg font-semibold">Visual storytelling through motion & systems</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services" class="py-8 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex items-center justify-between mb-6">
+        <h2 class="text-2xl font-bold">Services</h2>
+        <span class="text-red text-sm font-medium">What I deliver</span>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="bg-card rounded-4xl p-6 hover:bg-[#1a1a1a] transition">
+          <div class="w-10 h-10 rounded-xl bg-red/10 flex items-center justify-center mb-5">
+            <span class="text-red font-bold text-lg">01</span>
+          </div>
+          <h3 class="text-lg font-bold mb-2">Brand Identity & Systems</h3>
+          <p class="text-muted text-sm leading-relaxed">Visual identities, editorial layouts, Swiss-inspired grids and complete brand systems.</p>
+        </div>
+        <div class="bg-card rounded-4xl p-6 hover:bg-[#1a1a1a] transition">
+          <div class="w-10 h-10 rounded-xl bg-red/10 flex items-center justify-center mb-5">
+            <span class="text-red font-bold text-lg">02</span>
+          </div>
+          <h3 class="text-lg font-bold mb-2">Motion & Broadcast</h3>
+          <p class="text-muted text-sm leading-relaxed">After Effects, Premiere Pro, TV graphics, educational visuals and promotional teasers.</p>
+        </div>
+        <div class="bg-card rounded-4xl p-6 hover:bg-[#1a1a1a] transition">
+          <div class="w-10 h-10 rounded-xl bg-red/10 flex items-center justify-center mb-5">
+            <span class="text-red font-bold text-lg">03</span>
+          </div>
+          <h3 class="text-lg font-bold mb-2">UI & AI Content</h3>
+          <p class="text-muted text-sm leading-relaxed">Figma interfaces, visual composition and AI-assisted image & video production.</p>
+        </div>
+        <div class="bg-card rounded-4xl p-6 hover:bg-[#1a1a1a] transition">
+          <div class="w-10 h-10 rounded-xl bg-red/10 flex items-center justify-center mb-5">
+            <span class="text-red font-bold text-lg">04</span>
+          </div>
+          <h3 class="text-lg font-bold mb-2">Video Editing</h3>
+          <p class="text-muted text-sm leading-relaxed">Narrative editing, color, sound design and delivery for digital & broadcast.</p>
+        </div>
+        <div class="bg-card rounded-4xl p-6 hover:bg-[#1a1a1a] transition">
+          <div class="w-10 h-10 rounded-xl bg-red/10 flex items-center justify-center mb-5">
+            <span class="text-red font-bold text-lg">05</span>
+          </div>
+          <h3 class="text-lg font-bold mb-2">Campaign Graphics</h3>
+          <p class="text-muted text-sm leading-relaxed">Key visuals, social assets, presentation decks and multi-format campaigns.</p>
+        </div>
+        <div class="bg-card rounded-4xl p-6 hover:bg-[#1a1a1a] transition">
+          <div class="w-10 h-10 rounded-xl bg-red/10 flex items-center justify-center mb-5">
+            <span class="text-red font-bold text-lg">06</span>
+          </div>
+          <h3 class="text-lg font-bold mb-2">Remote Collaboration</h3>
+          <p class="text-muted text-sm leading-relaxed">Full-time freelance & long-term retainers with international studios and brands.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SELECTED WORK ========== -->
+  <section id="work" class="py-8 px-4">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex items-center justify-between mb-6">
+        <h2 class="text-2xl font-bold">Selected Work</h2>
+        <span class="text-red text-sm font-medium">All Projects</span>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        
+        <!-- Cosma -->
+        <div class="bg-card rounded-4xl overflow-hidden group project-card">
+          <div class="aspect-[4/3] relative overflow-hidden">
+            <img src="assets/images/cosma-poster.jpg" alt="Cosma brand identity poster — contemporary suiting visual system" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5">
+            <div class="text-red text-xs font-semibold mb-2">Brand Identity & Editorial</div>
+            <h3 class="font-bold mb-1">Cosma</h3>
+            <p class="text-muted text-xs leading-relaxed">Contemporary suiting brand — complete visual identity system, pattern design, packaging and editorial presentation.</p>
+          </div>
+        </div>
+
+        <!-- Cosma Palette -->
+        <div class="bg-card rounded-4xl overflow-hidden group project-card">
+          <div class="aspect-[4/3] relative overflow-hidden">
+            <img src="assets/images/cosma-palette.jpg" alt="Cosma brand color palette and visual system" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5">
+            <div class="text-red text-xs font-semibold mb-2">Brand System</div>
+            <h3 class="font-bold mb-1">Cosma — Palette & Pattern</h3>
+            <p class="text-muted text-xs leading-relaxed">Detailed brand palette, textile patterns and supporting visual language for the Cosma identity.</p>
+          </div>
+        </div>
+
+        <!-- Soraya -->
+        <div class="bg-card rounded-4xl overflow-hidden group project-card">
+          <div class="aspect-[4/3] relative overflow-hidden">
+            <img src="assets/images/soraya.jpg" alt="Soraya TV Program broadcast graphics and on-air design" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5">
+            <div class="text-red text-xs font-semibold mb-2">Broadcast & TV Graphics</div>
+            <h3 class="font-bold mb-1">Soraya TV Program</h3>
+            <p class="text-muted text-xs leading-relaxed">Senior Graphic Designer for the television program — on-air graphics, promotional visuals and studio assets.</p>
+          </div>
+        </div>
+
+        <!-- Hoor -->
+        <div class="bg-card rounded-4xl overflow-hidden group project-card">
+          <div class="aspect-[4/3] relative overflow-hidden">
+            <img src="assets/images/hoor.jpg" alt="Hoor visual design project with strong conceptual direction" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5">
+            <div class="text-red text-xs font-semibold mb-2">Visual Design</div>
+            <h3 class="font-bold mb-1">Hoor</h3>
+            <p class="text-muted text-xs leading-relaxed">Creative visual project with strong conceptual direction and refined graphic execution.</p>
+          </div>
+        </div>
+
+        <!-- Nevo -->
+        <div class="bg-card rounded-4xl overflow-hidden group project-card">
+          <div class="aspect-[4/3] relative overflow-hidden">
+            <img src="assets/images/nevo-01.jpg" alt="Nevo brand and visual identity exploration" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5">
+            <div class="text-red text-xs font-semibold mb-2">Brand & AI Visuals</div>
+            <h3 class="font-bold mb-1">Nevo</h3>
+            <p class="text-muted text-xs leading-relaxed">Contemporary brand exploration combining clean typography, AI-assisted visuals and modern graphic language.</p>
+          </div>
+        </div>
+
+        <!-- Novaora -->
+        <div class="bg-card rounded-4xl overflow-hidden group project-card">
+          <div class="aspect-[4/3] relative overflow-hidden">
+            <img src="assets/images/novaora-01.jpg" alt="Novaora visual identity and digital design" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5">
+            <div class="text-red text-xs font-semibold mb-2">Digital Identity</div>
+            <h3 class="font-bold mb-1">Novaora</h3>
+            <p class="text-muted text-xs leading-relaxed">Modern digital brand identity with refined composition and AI-enhanced visual storytelling.</p>
+          </div>
+        </div>
+
+        <!-- Velora -->
+        <div class="bg-card rounded-4xl overflow-hidden group project-card">
+          <div class="aspect-[4/3] relative overflow-hidden">
+            <img src="assets/images/velora-01.jpg" alt="Velora brand identity and visual system" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5">
+            <div class="text-red text-xs font-semibold mb-2">Brand Identity</div>
+            <h3 class="font-bold mb-1">Velora</h3>
+            <p class="text-muted text-xs leading-relaxed">Elegant visual identity system with sophisticated color, typography and supporting graphic elements.</p>
+          </div>
+        </div>
+
+        <!-- Vesal -->
+        <div class="bg-card rounded-4xl overflow-hidden group project-card">
+          <div class="aspect-[4/3] relative overflow-hidden">
+            <img src="assets/images/vesal-01.jpg" alt="Vesal mobile photography and visual campaign" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5">
+            <div class="text-red text-xs font-semibold mb-2">Campaign & Photography</div>
+            <h3 class="font-bold mb-1">Vesal</h3>
+            <p class="text-muted text-xs leading-relaxed">Visual campaign and mobile photography direction with strong narrative and refined composition.</p>
+          </div>
+        </div>
+
+        <!-- Montag -->
+        <div class="bg-card rounded-4xl overflow-hidden group project-card">
+          <div class="aspect-[4/3] relative overflow-hidden">
+            <img src="assets/images/montag.jpg" alt="Montag conceptual visual design" class="w-full h-full object-cover">
+          </div>
+          <div class="p-5">
+            <div class="text-red text-xs font-semibold mb-2">Conceptual Design</div>
+            <h3 class="font-bold mb-1">Montag</h3>
+            <p class="text-muted text-xs leading-relaxed">Conceptual visual project exploring narrative, form and strong graphic storytelling.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== COLLABORATION ========== -->
+  <section class="py-8 px-4">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Collaboration Models</h2>
+      <div class="grid md:grid-cols-3 gap-4">
+        <div class="bg-card rounded-4xl p-6 border border-white/5">
+          <h3 class="font-bold text-lg mb-2">Single Project</h3>
+          <p class="text-muted text-sm mb-6 leading-relaxed">Brand kits, promo edits, campaign assets or focused sprints.</p>
+          <a href="#contact" class="inline-block text-sm font-medium text-red hover:underline">Discuss →</a>
+        </div>
+        <div class="red-gradient rounded-4xl p-6 relative overflow-hidden">
+          <div class="absolute top-4 right-4 bg-white/20 text-xs font-bold px-3 py-1 rounded-full">Featured</div>
+          <h3 class="font-bold text-lg mb-2">Complete Package</h3>
+          <p class="text-white/90 text-sm mb-6 leading-relaxed">End-to-end identity + motion + video + UI & AI direction.</p>
+          <a href="#contact" class="inline-block text-sm font-bold bg-white text-red px-4 py-2 rounded-full hover:bg-white/90 transition">Start Project</a>
+        </div>
+        <div class="bg-card rounded-4xl p-6 border border-white/5">
+          <h3 class="font-bold text-lg mb-2">Monthly Retainer</h3>
+          <p class="text-muted text-sm mb-6 leading-relaxed">Ongoing design, motion, video and AI content with priority access.</p>
+          <a href="#contact" class="inline-block text-sm font-medium text-red hover:underline">Discuss →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="py-8 px-4 pb-16">
+    <div class="max-w-6xl mx-auto">
+      <div class="red-gradient rounded-5xl overflow-hidden relative">
+        <div class="grid lg:grid-cols-2">
+          <div class="p-10 lg:p-14 flex flex-col justify-center">
+            <h2 class="text-3xl lg:text-4xl font-black leading-tight mb-4">
+              Let’s create something that stands out
+            </h2>
+            <p class="text-white/80 text-sm mb-8 max-w-sm">
+              Available for full-time freelance and remote international collaborations.
+            </p>
+            <a href="mailto:hosseinm848@gmail.com" class="inline-flex items-center gap-2 bg-white text-red font-bold px-6 py-3.5 rounded-full w-fit hover:bg-white/90 transition">
+              hosseinm848@gmail.com
+            </a>
+            <p class="text-white/60 text-xs mt-4">Iran · Open to Remote & International Work</p>
+          </div>
+          <div class="relative min-h-[280px] lg:min-h-full">
+            <img src="assets/images/portrait-studio.jpg" alt="Seyed Kamali" class="absolute inset-0 w-full h-full object-cover object-top">
+            <div class="absolute inset-0 bg-gradient-to-l from-transparent to-[#E53935]/80"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="border-t border-white/10 py-10 px-4">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full overflow-hidden">
+          <img src="assets/images/portrait-studio.jpg" alt="" class="w-full h-full object-cover">
+        </div>
+        <div>
+          <div class="font-semibold text-sm">Seyed M. H. Kamali</div>
+          <div class="text-xs text-muted">Senior Designer</div>
+        </div>
+      </div>
+      <div class="text-xs text-muted">
+        © 2025 · All rights reserved
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
